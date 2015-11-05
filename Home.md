@@ -8,7 +8,7 @@ Aquí recopilamos toda a información de interese para o [Recuncho Maker][REC01]
 - Doutor Maker
 
 
-## Organización
+## Asociación
 
 - [Recepción de novos membros][PRO01]
 
