@@ -5,12 +5,14 @@ Aquí recopilamos toda a información de interese para o [Recuncho Maker][REC01]
 
 ## Proxectos
 
--ToDo-
+- Doutor Maker
 
 
 ## Organización
 
--ToDo-
+- [Recepción de novos membros][PRO01]
 
 
+<!-- ligazóns -->
+[PRO01]: Protocolo-Novos-Membros
 [REC01]: http://recunchomaker.org
