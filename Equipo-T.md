@@ -16,6 +16,8 @@ A súa actividade vai na liña de __recuperar e arranxar cousas que son vellas o
 
 -ToDo-
 
+ * Fotos: https://www.flickr.com/photos/recunchomaker/tags/marcadorstaisabel/
+
 
 
 
