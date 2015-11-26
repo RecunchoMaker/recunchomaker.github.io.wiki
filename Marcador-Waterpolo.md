@@ -6,7 +6,8 @@ En vista do éxito, decidimos, a lo menos, desmontar algúns elementos da súa p
 
 Todos os elementos metálicos, incluíndo as patas dos leds que forman os segmentos, están moi degradados.
 
-Ao díxito chega un conxunto de 7 cables. Dous máis grosos, que corresponden a alimentación dos leds (debe ser 12v), outro co positivo da alimentación da lóxica (+5V, a masa é común á outra alimentación), e 4 liñas de datos. 
+Ao díxito chega un conxunto de 7 cables. Dous máis grosos, que corresponden a alimentación dos leds (debe ser 12v), outro co positivo da alimentación da lóxica (+5V, a masa é común á outra alimentación), e 4 liñas de datos.
+ 
 Ten 5 circuítos integrados. O primeiro é un codificador BCD-7 segmentos (74LS247), do que sae unha liña para cada segmento do díxito. Cada liña pasa despois por un inversor (2* 74LS04) e logo por un Darlington (ULN2803A) que é quen fai a conmutación  dos leds.
 
 Os leds están en grupos de tres en serie con unha resistencia de 100 Ω. Os segmentos verticais están formados por 21 leds (7 grupos de 3) e os horizontais por 27 (9 grupos).
