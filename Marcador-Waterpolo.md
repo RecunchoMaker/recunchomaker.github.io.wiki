@@ -1,11 +1,14 @@
 # Marcador da pisciña Santa Isabel (2015.11)
 
 Na primeira visita, atopamos a primeira dificultade: baixar o marcador do seu emprazamento. A caixa é de ferro, e está moi oxidada. O peso debe ser uns 100Kg, polo que tentar baixalo a pulso con dúas escaleiras, non é moi boa idea.
+
 En vista do éxito, decidimos, a lo menos, desmontar algúns elementos da súa parte frontal. Desmontamos os carteis de "local" e "visitante", e mais un dos grandes díxitos de 7 segmentos.
+
 Todos os elementos metálicos, incluíndo as patas dos leds que forman os segmentos, están moi degradados.
 
 Ao díxito chega un conxunto de 7 cables. Dous máis grosos, que corresponden a alimentación dos leds (debe ser 12v), outro co positivo da alimentación da lóxica (+5V, a masa é común á outra alimentación), e 4 liñas de datos. 
 Ten 5 circuítos integrados. O primeiro é un codificador BCD-7 segmentos (74LS247), do que sae unha liña para cada segmento do díxito. Cada liña pasa despois por un inversor (2* 74LS04) e logo por un Darlington (ULN2803A) que é quen fai a conmutación  dos leds.
+
 Os leds están en grupos de tres en serie con unha resistencia de 100 Ω. Os segmentos verticais están formados por 21 leds (7 grupos de 3) e os horizontais por 27 (9 grupos).
 
 * Fotos: https://www.flickr.com/photos/recunchomaker/tags/marcadorstaisabel/
