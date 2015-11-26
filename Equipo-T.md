@@ -12,14 +12,11 @@ A súa actividade vai na liña de __recuperar e arranxar cousas que son vellas o
 
 ## Actividades executadas
 
-### Marcador da pisciña Santa Isabel (2015.11)
-
--ToDo-
-
- * Fotos: https://www.flickr.com/photos/recunchomaker/tags/marcadorstaisabel/
+### [Marcador da pisciña Santa Isabel][WAT01]
 
 
 
 
 [REC01]: http://recunchomaker.org
 [TIN01]: https://en.wikipedia.org/wiki/Tinkering
+[WAT01]: Marcador-Waterpolo
