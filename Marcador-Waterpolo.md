@@ -4,6 +4,8 @@ Na primeira visita, atopamos a primeira dificultade: baixar o marcador do seu em
 
 En vista do éxito, decidimos, a lo menos, desmontar algúns elementos da súa parte frontal. Desmontamos os carteis de "local" e "visitante", e mais un dos grandes díxitos de 7 segmentos.
 
+![Dixito (parte traseira)](https://www.flickr.com/photos/recunchomaker/23225526631)
+
 Todos os elementos metálicos, incluíndo as patas dos leds que forman os segmentos, están moi degradados.
 
 Ao díxito chega un conxunto de 7 cables. Dous máis grosos, que corresponden a alimentación dos leds (debe ser 12v), outro co positivo da alimentación da lóxica (+5V, a masa é común á outra alimentación), e 4 liñas de datos.
