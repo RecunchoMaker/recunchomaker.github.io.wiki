@@ -2,7 +2,7 @@
 
 Na primeira visita, atopamos a primeira dificultade: baixar o marcador do seu emprazamento. A caixa é de ferro, e está moi oxidada. O peso debe ser uns 100Kg, polo que tentar baixalo a pulso con dúas escaleiras, non é moi boa idea.
 
-En vista do éxito, decidimos, a lo menos, desmontar algúns elementos da súa parte frontal. Desmontamos os carteis de "local" e "visitante" e descubrimos a bucina de aire comprimido, xunto có compresor e a súa fonte de alimentación, composta por un transformador toroidal e unha ponte de diodos.
+En vista do éxito, decidimos, a lo menos, desmontar algúns elementos da súa parte frontal. Desmontamos os carteis de "local" e "visitante" e descubrimos a bucina de aire comprimido, xunto có compresor (activado cun relé) e a súa fonte de alimentación, composta por un transformador toroidal e unha ponte de diodos.
 
 ![Bucina](https://c1.staticflickr.com/1/691/23339211261_6a12b5b505_b.jpg)
 
