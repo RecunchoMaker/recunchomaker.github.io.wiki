@@ -4,15 +4,19 @@ Na primeira visita, atopamos a primeira dificultade: baixar o marcador do seu em
 
 En vista do éxito, decidimos, a lo menos, desmontar algúns elementos da súa parte frontal. Desmontamos os carteis de "local" e "visitante", e mais un dos grandes díxitos de 7 segmentos.
 
+![Díxito (parte traseira)](https://c2.staticflickr.com/6/5743/23225526631_b9fba31485_b.jpg)
 
-![Díxito (parte traseira)](https://c2.staticflickr.com/6/5743/23225526631_b9fba31485_n.jpg)
-
+Ao díxito chega un conxunto de 7 cables. Dous máis grosos, que corresponden a alimentación dos leds (+Vcc e terra), outro co positivo da alimentación da lóxica (+Vdd=5V, a terra é común á outra alimentación), e 4 liñas de datos.
 
 Todos os elementos metálicos, incluíndo as patas dos leds que forman os segmentos, están moi degradados.
 
-Ao díxito chega un conxunto de 7 cables. Dous máis grosos, que corresponden a alimentación dos leds (debe ser 12v), outro co positivo da alimentación da lóxica (+5V, a masa é común á outra alimentación), e 4 liñas de datos.
- 
-Ten 5 circuítos integrados. O primeiro é un codificador BCD-7 segmentos (74LS247), do que sae unha liña para cada segmento do díxito. Cada liña pasa despois por un inversor (2* 74LS04) e logo por un Darlington (2* ULN2803A), que é quen fai a conmutación  dos leds.
+![Detalle leds](https://c1.staticflickr.com/1/686/23334389711_5889eb0d38_b.jpg)
+
+Ten 5 circuítos integrados. 
+
+![Circuítos integrados](https://c1.staticflickr.com/1/739/23048983609_fb5d49b5f7_b.jpg)
+
+O primeiro é un codificador BCD-7 segmentos (74LS247), do que sae unha liña para cada segmento do díxito. Cada liña pasa despois por un inversor (2* 74LS04) e logo por un Darlington (2* ULN2803A), que é quen fai a conmutación  dos leds.
 
 Os leds están en grupos de tres en serie con unha resistencia de 100 Ω. Os segmentos verticais están formados por 21 leds (7 grupos de 3) e os horizontais por 27 (9 grupos). En total, 165 leds.
 
