@@ -1,0 +1,99 @@
+
+# Introducción a *Markdown*
+
+## Qué é Markdown
+
+Markdown é unha "linguaxe de marcado" moi sinxelo, que nos permite engadir certos elementos de formato a un texto plano. Deste xeito pódense facer documentos con negritas, cursivas, táboas, ligazóns... con calquera editor de texto plano que se esté acostumado a utilizar.
+
+## Software necesario
+
+Para *editar* texto en markdown simplemente é necesario un editor de texto plano (como pico, nano, mousepad, gedit en Linux, ou notepad en Windows). 
+
+Para *visualizar* texto en markdown, podemos, ou ben utilizar un visualizador ou convertilo con algunha ferramenta a HTML e velo nun navegador.
+
+### Visualizadores
+* retext (linux)
+* *ToDo*
+
+### Conversores
+* pandoc (linux)
+* *ToDo*
+
+## Primeiros pasos
+
+Para empezar a entender cómo funciona o markdown, comencemos creando un novo ficheiro no noso ordenador, ao que chamaremos "tutorial.md". A extensión *md*, aínda que non é necesaria, permítenos identificar posteriormente que ese ficheiro está en formato markdown.
+
+Unha vez creado o ficheiro, pegamos o seguinte texto.
+
+```
+# Exemplo de markdown
+
+Este párrafo está escrito con markdown. Podense poñer *cursivas* e **negritas**.
+
+## Ventaxas
+* Facil de aprender
+* O texto escrito en markdown é tamén doado de ler
+```
+
+Como se pode ver, o texto é perfectamente lexible sin necesidade de un visualizador pero para ver cómo queda realmente, podemos, ou ben abrilo no visualizador que teñamos instalado ou senón, convertímolo a HTML.  Por exemplo, para convertilo con **pandoc** sería:
+
+`$ pandoc --ascii --from markdown_github tutorial.md > tutorial.html`
+
+Esta instrucción traduce o arquivo a un ficheiro html que podemos abrir directamente no navegador. Utilizamos a opción **--ascii** para non ter problemas cos acentos e a letra ñ, e a opción **markdown_github** para utilizar o "sabor" markdown de github (que será co que traballemos habitualmente). Agora podemos abrir o ficheiro convertido, por exemplo, con
+
+`$ firefox tutorial.html`
+
+## Entendendo o formato
+
+Se seguiches os pasos ata agora, estarás vendo no navegador unha páxina web na que o texto está formateado, aparecen negritas, cursivas, os títulos están con distintos tamaños, e incluso temos unha lista de "ventaxas" correctamente tabulada. Vendo o ficheiro orixinal é moi fácil saber cómo se consigue o formato.
+
+Aquí hai uns exemplos de formato seguidos da presentación que se consigue.
+
+---
+#### Negritas e cursivas
+`As **negritas** e *cursivas* consiguense delimitando as palabras con un ou dous asteriscos.`
+As **negritas** e *cursivas* consiguense delimitando as palabras con un ou dous asteriscos.
+
+`O asterisco e o guión baixo son equivalentes. Así **podemos tamén _poñer cursiva_ dentro dunha negrita**`
+O asterisco e o guión baixo son equivalentes. Así **podemos tamén _poñer cursiva_ dentro dunha negrita**
+---
+#### Títulos de cabeceira
+As distintas cabeceiras consíguense colocando tantos # como subniveles queiramos. Por exemplo:
+```
+# Título 1
+## Título 2 un pouco máis pequeno
+## Título nivel 3 aínda máis pequeno
+```
+
+# Título 1
+## Título 2 un pouco máis pequeno
+## Título nivel 3 aínda máis pequeno
+
+---
+#### Listas
+```
+* Esta e unha lista de cousas
+* Cada liña ten un asterisco inicial
+```
+* Esta e unha lista de cousas
+* Cada liña ten un asterisco inicial
+
+---
+#### Enlaces
+```
+[Recuhcho Maker](http://rekunchomaker.org)
+[Twiter do recuncho](https://twiter.com/recunchomaker)
+[Facebook do recuncho](https://es-es.facebook.com/recunchomaker)
+[Github do recuhco](https://github.com/RecuhchoMaker)
+```
+[Recuhcho Maker](http://rekunchomaker.org)
+[Twiter do recuncho](https://twiter.com/recunchomaker)
+[Facebook do recuncho](https://es-es.facebook.com/recunchomaker)
+[Github do recuhco](https://github.com/RecuhchoMaker)
+
+## Aprendendo máis
+
+Esto non pretende ser un tutorial exhaustivo de *markdown*, simplemente senta unha base para que vexades que é moi sinxelo. Como sempre, a mellor forma de aprender é comenzar a utilizalo. Para aprender máis:
+
+[Markdown na wikipedia](https://es.wikipedia.org/wiki/Markdown)
+[Chuletas de markdown gráficas](https://www.google.es/search?q=markdown+cheatsheet&safe=off&client=ubuntu&hs=vMW&channel=fs&source=lnms&tbm=isch&sa=X&ved=0ahUKEwinj6uN8rjJAhUKvRoKHUusBIoQ_AUIBygB&biw=1280&bih=658)
