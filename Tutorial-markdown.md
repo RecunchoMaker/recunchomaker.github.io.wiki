@@ -94,14 +94,18 @@ As distintas cabeceiras consíguense colocando tantos # como subniveles queiramo
 [Facebook do recuncho](https://es-es.facebook.com/recunchomaker)
 [Github do recuhco](https://github.com/RecuhchoMaker)
 ```
-[Recuhcho Maker](http://rekunchomaker.org)
+[Recuncho Maker](http://rekunchomaker.org)
+
 [Twiter do recuncho](https://twiter.com/recunchomaker)
+
 [Facebook do recuncho](https://es-es.facebook.com/recunchomaker)
-[Github do recuhco](https://github.com/RecuhchoMaker)
+
+[Github do recuncho](https://github.com/RecuhchoMaker)
 
 ## Aprendendo máis
 
 Esto non pretende ser un tutorial exhaustivo de *markdown*, simplemente senta unha base para que vexades que é moi sinxelo. Como sempre, a mellor forma de aprender é comenzar a utilizalo. Para aprender máis:
 
 [Markdown na wikipedia](https://es.wikipedia.org/wiki/Markdown)
+
 [Chuletas de markdown gráficas](https://www.google.es/search?q=markdown+cheatsheet&safe=off&client=ubuntu&hs=vMW&channel=fs&source=lnms&tbm=isch&sa=X&ved=0ahUKEwinj6uN8rjJAhUKvRoKHUusBIoQ_AUIBygB&biw=1280&bih=658)
