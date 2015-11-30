@@ -51,14 +51,19 @@ Aquí hai uns exemplos de formato seguidos da presentación que se consigue.
 
 ---
 #### Negritas e cursivas
+
 `As **negritas** e *cursivas* consiguense delimitando as palabras con un ou dous asteriscos.`
+
 As **negritas** e *cursivas* consiguense delimitando as palabras con un ou dous asteriscos.
 
 `O asterisco e o guión baixo son equivalentes. Así **podemos tamén _poñer cursiva_ dentro dunha negrita**`
+
 O asterisco e o guión baixo son equivalentes. Así **podemos tamén _poñer cursiva_ dentro dunha negrita**
 ---
 #### Títulos de cabeceira
+
 As distintas cabeceiras consíguense colocando tantos # como subniveles queiramos. Por exemplo:
+
 ```
 # Título 1
 ## Título 2 un pouco máis pequeno
@@ -71,6 +76,7 @@ As distintas cabeceiras consíguense colocando tantos # como subniveles queiramo
 
 ---
 #### Listas
+
 ```
 * Esta e unha lista de cousas
 * Cada liña ten un asterisco inicial
