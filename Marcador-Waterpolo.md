@@ -4,7 +4,9 @@ Na primeira visita, atopamos a primeira dificultade: baixar o marcador do seu em
 
 En vista do éxito, decidimos, a lo menos, desmontar algúns elementos da súa parte frontal. Desmontamos os carteis de "local" e "visitante", e mais un dos grandes díxitos de 7 segmentos.
 
-![Dixito (parte traseira)](https://www.flickr.com/photos/recunchomaker/23225526631)
+
+![Díxito (parte traseira)](https://c2.staticflickr.com/6/5743/23225526631_b9fba31485_n.jpg)
+
 
 Todos os elementos metálicos, incluíndo as patas dos leds que forman os segmentos, están moi degradados.
 
