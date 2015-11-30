@@ -54,11 +54,13 @@ Aquí hai uns exemplos de formato seguidos da presentación que se consigue.
 
 `As **negritas** e *cursivas* consiguense delimitando as palabras con un ou dous asteriscos.`
 
+
 As **negritas** e *cursivas* consiguense delimitando as palabras con un ou dous asteriscos.
 
 `O asterisco e o guión baixo son equivalentes. Así **podemos tamén _poñer cursiva_ dentro dunha negrita**`
 
 O asterisco e o guión baixo son equivalentes. Así **podemos tamén _poñer cursiva_ dentro dunha negrita**
+
 ---
 #### Títulos de cabeceira
 
