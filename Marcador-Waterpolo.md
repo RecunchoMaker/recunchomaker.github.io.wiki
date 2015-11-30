@@ -18,6 +18,9 @@ Ten 5 circuítos integrados.
 
 O primeiro é un codificador BCD-7 segmentos (74LS247), do que sae unha liña para cada segmento do díxito. Cada liña pasa despois por un inversor (2* 74LS04) e logo por un Darlington (2* ULN2803A), que é quen fai a conmutación  dos leds.
 
-Os leds están en grupos de tres en serie con unha resistencia de 100 Ω. Os segmentos verticais están formados por 21 leds (7 grupos de 3) e os horizontais por 27 (9 grupos). En total, 165 leds.
+Os leds están en grupos de tres en serie con unha resistencia de 100 Ω (tamén hai grupos de dous leds). Os segmentos verticais están formados por 21 leds (7 grupos de 3) e os horizontais superior e inferior por 27 (9 grupos) e o central por 25 (7 grupos de 3 e 2 grupos de 2 leds). En total, 163 leds.
 
-* Fotos: https://www.flickr.com/photos/recunchomaker/tags/marcadorstaisabel/
+O esquema electrónico e o seguinte:
+
+
+* Máis fotos: https://www.flickr.com/photos/recunchomaker/tags/marcadorstaisabel/
