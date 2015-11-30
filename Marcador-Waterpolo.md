@@ -10,17 +10,17 @@ Tamén desmontamos un dos grandes díxitos de 7 segmentos.
 
 ![Díxito (parte traseira)](https://c2.staticflickr.com/6/5743/23225526631_b9fba31485_b.jpg)
 
-Ao díxito chega un conxunto de 7 cables. Dous máis grosos, que corresponden a alimentación dos leds (+Vcc e terra), outro co positivo da alimentación da lóxica (+Vdd=5V, a terra é común á outra alimentación), e 4 liñas de datos.
+Ao díxito chega un conxunto de 7 cables. Dous máis grosos, que corresponden a alimentación dos leds (+Vcc e terra), outro co positivo da alimentación da lóxica (+Vdd=5V, a terra é común á outra alimentación), e 4 liñas de datos. Todos o cables están soldados directamente á placa, sen utilizar o conector, que está en moi mal estado. Isto indica que xa foi reparado en moitas ocasións.
 
 Todos os elementos metálicos, incluíndo as patas dos leds que forman os segmentos, están moi degradados.
 
 ![Detalle leds](https://c1.staticflickr.com/1/686/23334389711_5889eb0d38_b.jpg)
 
-Ten 5 circuítos integrados. 
+A lóxica está composta por 5 circuítos integrados. 
 
 ![Circuítos integrados](https://c1.staticflickr.com/1/739/23048983609_fb5d49b5f7_b.jpg)
 
-O primeiro é un codificador BCD-7 segmentos (74LS247), do que sae unha liña para cada segmento do díxito. Cada liña pasa despois por un inversor (2* 74LS04) e logo por un Darlington (2* ULN2803A), que é quen fai a conmutación  dos leds.
+O primeiro é un codificador BCD-7 segmentos ([74LS247](http://www.uni-kl.de/elektronik-lager/417795)), do que sae unha liña para cada segmento do díxito. Cada liña pasa despois por un inversor (2* [74LS04](http://www.ti.com/lit/ds/symlink/sn74ls04.pdf)) e logo por un Darlington (2* [ULN2803A](http://www.ti.com/lit/ds/symlink/uln2803a.pdf)), que é quen fai a conmutación  dos leds.
 
 Os leds están en grupos de tres en serie con unha resistencia de 100 Ω (tamén hai grupos de dous leds). Os segmentos verticais están formados por 21 leds (7 grupos de 3) e os horizontais superior e inferior por 27 (9 grupos) e o central por 25 (7 grupos de 3 e 2 grupos de 2 leds). En total, 163 leds.
 
