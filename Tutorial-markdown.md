@@ -11,6 +11,12 @@ Para *editar* texto en markdown simplemente é necesario un editor de texto plan
 
 Para *visualizar* texto en markdown, podemos, ou ben utilizar un visualizador ou convertilo con algunha ferramenta a HTML e velo nun navegador.
 
+Tamén podemos utilizar ferramentas online, sen necesidade de instalar nada. Para empezar a probar cousas, é a opción máis sinxela con diferencia.
+
+### Ferramentas online
+* [Dillinger](http://dilinger.io)
+* [Hashify](http://hashify.me)
+
 ### Visualizadores
 * retext (linux)
 * *ToDo*
@@ -21,9 +27,7 @@ Para *visualizar* texto en markdown, podemos, ou ben utilizar un visualizador ou
 
 ## Primeiros pasos
 
-Para empezar a entender cómo funciona o markdown, comencemos creando un novo ficheiro no noso ordenador, ao que chamaremos "tutorial.md". A extensión *md*, aínda que non é necesaria, permítenos identificar posteriormente que ese ficheiro está en formato markdown.
-
-Unha vez creado o ficheiro, pegamos o seguinte texto.
+Para empezar a entender cómo funciona o markdown, o máis sinxelo é ir a algunha das páxinas do apartado anterior e empezar a teclear. Por exemplo, probamos a pegar o seguinte texto na parte esquerda:
 
 ```
 # Exemplo de markdown
@@ -31,11 +35,15 @@ Unha vez creado o ficheiro, pegamos o seguinte texto.
 Este párrafo está escrito con markdown. Podense poñer *cursivas* e **negritas**.
 
 ## Ventaxas
-* Facil de aprender
+* Fácil de aprender
 * O texto escrito en markdown é tamén doado de ler
 ```
 
-Como se pode ver, o texto é perfectamente lexible sin necesidade de un visualizador pero para ver cómo queda realmente, podemos, ou ben abrilo no visualizador que teñamos instalado ou senón, convertímolo a HTML.  Por exemplo, para convertilo con **pandoc** sería:
+Una vez pegado, veredes inmediatamente a "traducción" na parte dereita do navegador.
+
+Se non tedes conexión a internet, tamén podemos facer a mesma cousa en modo local. Creamos novo ficheiro no noso ordenador, ao que chamaremos, por exemplo, "tutorial.md". A extensión *md*, aínda que non é necesaria, permítenos identificar posteriormente que ese ficheiro está en formato markdown. Nese ficheiro pegamos o texto anterior.
+
+Para ver cómo queda realmente sen utiizar unha ferramenta online, podemos, ou ben abrilo no visualizador que teñamos instalado ou senón, convertímolo a HTML.  Por exemplo, para convertilo con **pandoc** sería:
 
 `$ pandoc --ascii --from markdown_github tutorial.md > tutorial.html`
 
@@ -45,17 +53,17 @@ Esta instrucción traduce o arquivo a un ficheiro html que podemos abrir directa
 
 ## Entendendo o formato
 
-Se seguiches os pasos ata agora, estarás vendo no navegador unha páxina web na que o texto está formateado, aparecen negritas, cursivas, os títulos están con distintos tamaños, e incluso temos unha lista de "ventaxas" correctamente tabulada. Vendo o ficheiro orixinal é moi fácil saber cómo se consigue o formato.
+Se seguiches os pasos ata agora, estarás vendo que con markdown consíguense formatear texto con negritas, cursivas, os títulos están con distintos tamaños, e incluso temos unha lista de "ventaxas" correctamente tabulada. Vendo o ficheiro orixinal é moi fácil saber cómo se consigue o formato.
 
 Aquí hai uns exemplos de formato seguidos da presentación que se consigue.
 
 ---
 #### Negritas e cursivas
 
-`As **negritas** e *cursivas* consiguense delimitando as palabras con un ou dous asteriscos.`
+`As **negritas** e *cursivas* consíguense delimitando as palabras con un ou dous asteriscos.`
 
 
-As **negritas** e *cursivas* consiguense delimitando as palabras con un ou dous asteriscos.
+As **negritas** e *cursivas* consíguense delimitando as palabras con un ou dous asteriscos.
 
 `O asterisco e o guión baixo son equivalentes. Así **podemos tamén _poñer cursiva_ dentro dunha negrita**`
 
@@ -69,12 +77,12 @@ As distintas cabeceiras consíguense colocando tantos # como subniveles queiramo
 ```
 # Título 1
 ## Título 2 un pouco máis pequeno
-## Título nivel 3 aínda máis pequeno
+### Título nivel 3 aínda máis pequeno
 ```
 
 # Título 1
 ## Título 2 un pouco máis pequeno
-## Título nivel 3 aínda máis pequeno
+### Título nivel 3 aínda máis pequeno
 
 ---
 #### Listas
