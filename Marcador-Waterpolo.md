@@ -26,5 +26,6 @@ Os leds están en grupos de tres en serie con unha resistencia de 100 Ω (tamén
 
 O esquema electrónico e o seguinte:
 
+![Esquema electrónico](https://github.com/RecunchoMaker/MarcadorWaterpolo/blob/master/recursos/EsquemaDixito.png)
 
 * Máis fotos: https://www.flickr.com/photos/recunchomaker/tags/marcadorstaisabel/
