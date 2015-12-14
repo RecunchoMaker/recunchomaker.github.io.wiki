@@ -41,15 +41,15 @@ Este párrafo está escrito con markdown. Podense poñer *cursivas* e **negritas
 
 Una vez pegado, veredes inmediatamente a "traducción" na parte dereita do navegador.
 
-Se non tedes conexión a internet, tamén podemos facer a mesma cousa en modo local. Creamos novo ficheiro no noso ordenador, ao que chamaremos, por exemplo, "tutorial.md". A extensión *md*, aínda que non é necesaria, permítenos identificar posteriormente que ese ficheiro está en formato markdown. Nese ficheiro pegamos o texto anterior.
+Se non tedes conexión a internet, tamén podemos facer a mesma cousa en modo local. Creamos novo ficheiro no noso ordenador, ao que chamaremos, por exemplo, "titorial.md". A extensión *md*, aínda que non é necesaria, permítenos identificar posteriormente que ese ficheiro está en formato markdown. Nese ficheiro pegamos o texto anterior.
 
 Para ver cómo queda realmente sen utiizar unha ferramenta online, podemos, ou ben abrilo no visualizador que teñamos instalado ou senón, convertímolo a HTML.  Por exemplo, para convertilo con **pandoc** sería:
 
-`$ pandoc --ascii --from markdown_github tutorial.md > tutorial.html`
+`$ pandoc --ascii --from markdown_github titorial.md > titorial.html`
 
 Esta instrucción traduce o arquivo a un ficheiro html que podemos abrir directamente no navegador. Utilizamos a opción **--ascii** para non ter problemas cos acentos e a letra ñ, e a opción **markdown_github** para utilizar o "sabor" markdown de github (que será co que traballemos habitualmente). Agora podemos abrir o ficheiro convertido, por exemplo, con
 
-`$ firefox tutorial.html`
+`$ firefox titorial.html`
 
 ## Entendendo o formato
 
@@ -112,7 +112,7 @@ As distintas cabeceiras consíguense colocando tantos # como subniveles queiramo
 
 ## Aprendendo máis
 
-Esto non pretende ser un tutorial exhaustivo de *markdown*, simplemente senta unha base para que vexades que é moi sinxelo. Como sempre, a mellor forma de aprender é comenzar a utilizalo. Para aprender máis:
+Esto non pretende ser un titorial exhaustivo de *markdown*, simplemente senta unha base para que vexades que é moi sinxelo. Como sempre, a mellor forma de aprender é comenzar a utilizalo. Para aprender máis:
 
 [Markdown na wikipedia](https://es.wikipedia.org/wiki/Markdown)
 
