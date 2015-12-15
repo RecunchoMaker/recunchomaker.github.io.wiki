@@ -7,6 +7,8 @@
 
 A idea principal é a __independencia de software__ para editar documentos de texto que precisan formato, á vez que o documento continúa a ser __lexible__ logo de engadir as marcas de formato. Ao ser texto simple, os documentos *Markdown* pódense crear e modificar co seu editor de textos favorito.
 
+![Conversión Markdown para web. Imaxe de anthonybush.com](img/sample_markdown_to_html_conversion.png)
+
 
 ## Software necesario
 
