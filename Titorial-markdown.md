@@ -1,13 +1,16 @@
 
 # Introducción a *Markdown*
 
-## Qué é Markdown
+## Que é Markdown
 
-Markdown é unha "linguaxe de marcado" moi sinxelo, que nos permite engadir certos elementos de formato a un texto plano. Deste xeito pódense facer documentos con negritas, cursivas, táboas, ligazóns... con calquera editor de texto plano que se esté acostumado a utilizar.
+*Markdown* é unha "linguaxe de marcado" moi sinxelo, que nos __permite engadir formato a un documento de texto__ (negriñas, cursivas, táboas, ligazóns...) independentemente de se o documento vai ser un PDF para imprimir, unha páxina web, un libro impreso, etc...
+
+A idea principal é a __independencia de software__ para editar documentos de texto que precisan formato, á vez que o documento continúa a ser __lexible__ logo de engadir as marcas de formato. Ao ser texto simple, os documentos *Markdown* pódense crear e modificar co seu editor de textos favorito.
+
 
 ## Software necesario
 
-Para *editar* texto en markdown simplemente é necesario un editor de texto plano (como pico, nano, mousepad, gedit en Linux, ou notepad en Windows). 
+Para editar texto en *Markdown* simplemente é necesario un editor de texto plano (como _nano_, _gedit_ en _GNU/Linux_, ou _Bloc de notas_ en _Windows_). 
 
 Para *visualizar* texto en markdown, podemos, ou ben utilizar un visualizador ou convertilo con algunha ferramenta a HTML e velo nun navegador.
 
