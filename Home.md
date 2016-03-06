@@ -13,7 +13,7 @@ Aquí recopilamos toda a información de interese para o [Recuncho Maker][REC01]
 
 - [Estatutos][EST01]
 - [Recepción de novos membros][PRO01]
-
+- [Ficha de inscrición de socios][https://docs.google.com/document/d/1k2TATbmWS9pJ77lSVPSJrVpGLh7Qyf-Sjhx6YQa4ltE/edit?usp=sharing]
 
 ## Titoriais
 
