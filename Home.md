@@ -13,7 +13,7 @@ Aquí recopilamos toda a información de interese para o [Recuncho Maker][REC01]
 
 - [Estatutos][EST01]
 - [Recepción de novos membros][PRO01]
-- [Ficha de inscrición de socios][https://docs.google.com/document/d/1k2TATbmWS9pJ77lSVPSJrVpGLh7Qyf-Sjhx6YQa4ltE/edit?usp=sharing]
+- [Ficha de inscrición de socios][INS01]
 
 ## Titoriais
 
@@ -22,6 +22,7 @@ Aquí recopilamos toda a información de interese para o [Recuncho Maker][REC01]
 <!-- ligazóns -->
 [EQU01]: Equipo-T
 [EST01]: Estatutos
+[INS01]: https://docs.google.com/document/d/1k2TATbmWS9pJ77lSVPSJrVpGLh7Qyf-Sjhx6YQa4ltE/edit?usp=sharing
 [PRO01]: Protocolo-Novos-Membros
 [PRO02]: https://docs.google.com/presentation/d/1ckSF0W48lZRUOg3znnY5CTKBPLtAWGdrm28bY3Bswno/edit#slide=id.p
 [REC01]: http://recunchomaker.org
