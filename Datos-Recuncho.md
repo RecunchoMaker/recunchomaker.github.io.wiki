@@ -9,4 +9,4 @@
 
 ## Rexistro de Asociacións
 
-    -ToDo: poñer aquí o tomo e lomo ;) -
+    - Rexistro Central de Asociacións da Xunta de Galicia: núm. 2015/19844 sección 1
