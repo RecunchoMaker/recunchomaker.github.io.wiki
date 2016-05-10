@@ -13,6 +13,7 @@ Aquí recopilamos toda a información de interese para o [Recuncho Maker][REC01]
 ## Asociación
 
 - [Estatutos][EST01]
+- [Datos Recuncho][REC02]
 - [Recepción de novos membros][PRO01]
 - [Ficha de inscrición de socios][INS01]
 
@@ -27,5 +28,6 @@ Aquí recopilamos toda a información de interese para o [Recuncho Maker][REC01]
 [INS01]: https://docs.google.com/document/d/1k2TATbmWS9pJ77lSVPSJrVpGLh7Qyf-Sjhx6YQa4ltE/edit?usp=sharing
 [PRO01]: Protocolo-Novos-Membros
 [REC01]: http://recunchomaker.org
+[REC02]: Datos-Recuncho
 [ROB01]: http://recunchomaker.org/robik
 [TIT01]: Titorial-markdown
