@@ -5,8 +5,9 @@ Aquí recopilamos toda a información de interese para o [Recuncho Maker][REC01]
 
 ## Proxectos
 
-- [Doutor Maker][PRO02]
+- [Doutor Maker][DOU01]
 - [Equipo-T][EQU01]
+- [Robik][ROB01]
 
 
 ## Asociación
@@ -20,10 +21,11 @@ Aquí recopilamos toda a información de interese para o [Recuncho Maker][REC01]
 - [Pequena introdución a Markdown][TIT01]
 
 <!-- ligazóns -->
+[DOU01]: https://docs.google.com/presentation/d/1ckSF0W48lZRUOg3znnY5CTKBPLtAWGdrm28bY3Bswno/edit#slide=id.p
 [EQU01]: Equipo-T
 [EST01]: Estatutos
 [INS01]: https://docs.google.com/document/d/1k2TATbmWS9pJ77lSVPSJrVpGLh7Qyf-Sjhx6YQa4ltE/edit?usp=sharing
 [PRO01]: Protocolo-Novos-Membros
-[PRO02]: https://docs.google.com/presentation/d/1ckSF0W48lZRUOg3znnY5CTKBPLtAWGdrm28bY3Bswno/edit#slide=id.p
 [REC01]: http://recunchomaker.org
+[ROB01]: http://recunchomaker.org/robik
 [TIT01]: Titorial-markdown
