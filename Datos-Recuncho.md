@@ -13,3 +13,17 @@
 * Rexistro na [Axencia Española de Protección de Datos][AEDP]
 
 [AEDP]: https://www.agpd.es/portalwebAGPD/ficheros_inscritos/titularidad_privada/resultado_privada_resumen-ides-idphp.php?cfichero=S5Sd5Tla1%2BNl9fDjaqQO%2FQ%3D%3D
+
+## Recuncho no mundo real
+
+* Travesa Escultor Asorey, 14 - Santiago de Compostela 
+* GPS - 42°53'04.2"N 8°32'18.4"W
+
+## Recuncho na rede
+
+* RecunchoMaker.org
+* Google Groups - http://cort.as/feV8
+* Github - http://cort.as/feVs
+* Flickr - http://cort.as/feWB
+* Telegram - http://cort.as/feWm
+* Twitter - http://cort.as/feWU
