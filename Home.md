@@ -8,6 +8,7 @@ Aquí recopilamos toda a información de interese para o [Recuncho Maker][REC01]
 - [Doutor Maker][DOU01]
 - [Equipo-T][EQU01]
 - [Robik][ROB01]
+- [CNC Fura-Can][FUR01]
 
 
 ## Asociación
@@ -25,6 +26,7 @@ Aquí recopilamos toda a información de interese para o [Recuncho Maker][REC01]
 [DOU01]: https://docs.google.com/presentation/d/1ckSF0W48lZRUOg3znnY5CTKBPLtAWGdrm28bY3Bswno/edit#slide=id.p
 [EQU01]: Equipo-T
 [EST01]: Estatutos
+[FUR01]: Fura-Can
 [INS01]: https://docs.google.com/document/d/1k2TATbmWS9pJ77lSVPSJrVpGLh7Qyf-Sjhx6YQa4ltE/edit?usp=sharing
 [PRO01]: Protocolo-Novos-Membros
 [REC01]: http://recunchomaker.org
