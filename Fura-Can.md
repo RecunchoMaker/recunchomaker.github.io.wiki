@@ -2,16 +2,13 @@
 
 Construcción dunha [CNC Cyclone][CYC01] no [Recuncho Maker][REC01].
 
-Esta é unha lista provisional, que iremos completando coas compras definitivas. Está prácticamente copiada de [Bill of Materials][CYC02].
-
 ## Financiación
 
-- Buscamos un patrocinador! [Contacta con nós][CON01] se estás interesado.
-
+- Buscamos un __patrocinador__! [Contacta con nós][CON01] se estás interesado.
 
 ## Lista de materiais 
 
-Extraída da [lista de materiais da Cyclone (Licenza CC-BY-SA R.Barrilero, C.García)](#)
+Esta é unha lista provisional, que iremos completando coas compras definitivas. Extraída da [lista de materiais da Cyclone][CYC02] (Licenza CC-BY-SA R.Barrilero, C.García)
 
 ### Ferretería
 
@@ -46,46 +43,50 @@ Extraída da [lista de materiais da Cyclone (Licenza CC-BY-SA R.Barrilero, C.Gar
 
 ### Electrónica
 
---
-| Descrición | Cantidade |
-|---|---|
-| Final de carreira | 2 |
-| Arduino UNO | 1 |
-| Placa CNC | 1 |
-| Drivers (Pololu A4988) | 3 |
-| Fonte de alimentación 12V (min. 2 Amp) | 1 |
-| Motores NEMA 17 | 3 |
-| Tubo termoretráctil | 1 metro |
+| Cant |                           Peza                          | Prezo | Importe |
+|-----:|---------------------------------------------------------|------:|--------:|
+|    2 | Final de carreira                                       |   x € |     x € |
+|    1 | Arduino Uno                                             |   x € |     x € |
+|    1 | Placa CNC                                               |   x € |     x € |
+|    3 | Drivers (Pololu A4988)                                  |   x € |     x € |
+|    1 | Fonte de alimentación 12V (mín. 2A)                     |   x € |     x € |
+|    3 | Motores NEMA 17                                         |   x € |     x € |
+|    1 | Tubo termoretráctil (1m)                                |   x € |     x € |
+|      |                                                 | **Total** |   **xxx €** | 
 
 ### Outros
---
-| Descripción | Cantidade |
-|---|---|
-| Cables sonda con pinzas cocodrilo | 2 |
-| Base principal de madeira ou plexiglass 280x250mm | 1 |
-| Base de traballo de madeira ou plexiglass. 215x120mm | 1 |
-| Tubo de silicona 12x16x50mm (para aspirador) | 1 metro |
-| Peiraos \* | 4 |
-| Tubo-guía para cables | 1 metro |
-| Dremel 200 | 1 |
+
+| Cant |                           Peza                          | Prezo | Importe |
+|-----:|---------------------------------------------------------|------:|--------:|
+|    2 | Cables sonda con pinzas cocodrilo                       |   x € |     x € |
+|    1 | Base principal de madeira ou plexiglass 280x250mm       |   x € |     x € |
+|    1 | Base de traballo de madeira ou plexiglass. 215x120mm    |   x € |     x € |
+|    1 | Tubo de silicona 12x16x50mm (para aspirador, 1 metro)   |   x € |     x € |
+|    4 | Peiraos\*                                               |   x € |     x € |
+|    1 | Tubo-guía para cables (1 metro)                         |   x € |     x € |
+|    1 | Dremel 200                                              |   x € |     x € |
+|      |                                                 | **Total** |   **xxx €** | 
+
+\* Ver características do peirao máis abaixo.
 
 ### Consumibles
 
---
-| Descripción | Cantidade |
-|---|---|
-| PCB's sen fibra de vidro (non FR4) | - |
-| Brocas/Fresas | - |
+| Cant |                           Peza                          | Prezo | Importe |
+|-----:|---------------------------------------------------------|------:|--------:|
+|    ? | PCB's sen fibra de vidro (non FR4)                      |   x € |     x € |
+|    ? | Brocas/Fresas                                           |   x € |     x € |
+|      |                                                 | **Total** |   **xxx €** | 
 
 
-\* O peirao ten que deslizarse fácilmente sobre a varilla de 8mm, e terán as seguintes características:
-```
-Lonxitude: 15mm
-Diámetro externo: 11mm
-Grosor do cable: 1mm
-Espirais: 5
-Final: pechado, sen limar
-```
+## Peirao
+
+O peirao ten que deslizarse fácilmente sobre a varilla de 8mm, e terán as seguintes características:
+
+* Lonxitude: 15mm
+* Diámetro externo: 11mm
+* Grosor do cable: 1mm
+* Espirais: 5
+* Final: pechado, sen limar
 
 
 
