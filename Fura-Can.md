@@ -6,56 +6,38 @@ Esta é unha lista provisional, que iremos completando coas compras definitivas.
 
 ## Lista de materiais 
 
-Parafusos
---
-| Medida | Cantidade |
-|---|---|
-| M3x18mm | 43 |
-| M3x10mm | 16 |
-| M3x20mm | 4 |
-| M3x8mm | 6 |
-| M3x25mm | 5 |
-| Espárrago M3x4mm | 3 |
+### Ferretería
 
-Arandelas
---
-| Medida | Cantidade |
-|---|---|
-| M3 | 8 |
-| M8 | 6 |
+| cant |                           peza                          | prezo | importe |
+|------|---------------------------------------------------------|-------|---------|
+|      | **Parafusos**                                           |       |         |
+|   43 | Cabeza hexagonal M3x18mm                                |   x € |     x € |
+|   16 | Cabeza hexagonal M3x10mm                                |   x € |     x € |
+|    4 | Cabeza hexagonal M3x20mm                                |   x € |     x € |
+|    6 | Cabeza hexagonal M3x8mm                                 |   x € |     x € |
+|    5 | Cabeza hexagonal M3x25mm                                |   x € |     x € |
+|    3 | Espárrago M3x4mm                                        |   x € |     x € |
+|      | **Arrandelas**                                          |       |         |
+|    8 | M3                                                      |   x € |     x € |
+|    6 | M8                                                      |   x € |     x € |
+|      | **Porcas**                                              |       |         |
+|   67 | M3                                                      |   x € |     x € |
+|   11 | M8                                                      |   x € |     x € |
+|    2 | M8 autoblocante                                         |   x € |     x € |
+|      | **Rodamentos**                                          |       |         |
+|   11 | LM8UU                                                   |   x € |     x € |
+|    5 | B608ZZ                                                  |   x € |     x € |
+|      | **Variñas lisas**                                       |       |         |
+|    2 | 8x210mm                                                 |   x € |     x € |
+|    2 | 8x150mm                                                 |   x € |     x € |
+|    2 | 8x250mm                                                 |   x € |     x € |
+|      | **Variñas roscadas**                                    |       |         |
+|    1 | M8x205mm                                                |   x € |     x € |
+|    1 | M8x290mm                                                |   x € |     x € |
+|    1 | M8x95mm                                                 |   x € |     x € |
 
-Porcas
---
-| Medida | Cantidade |
-|---|---|
-| M3 | 67 |
-| M8 | 11 |
-| M8 autoblocante | 2 |
+### Electrónica
 
-Rodamentos
---
-| Tipo | Cantidade |
-|---|---|
-| LM8UU | 11 |
-| B608ZZ | 5 |
-
-Variñas lisas
---
-| Medida | Cantidade |
-|---|---|
-| 8x210mm | 2 |
-| 8x150mm | 2 |
-| 8x250mm | 2 |
-
-Variñas roscadas
---
-| Item | Cantidade |
-|---|---|
-| M8x205mm | 1 |
-| M8x290mm | 1 |
-| M8x95mm | 1 |
-
-Electrónica
 --
 | Descrición | Cantidade |
 |---|---|
@@ -67,7 +49,7 @@ Electrónica
 | Motores NEMA 17 | 3 |
 | Tubo termoretráctil | 1 metro |
 
-Outros
+### Outros
 --
 | Descripción | Cantidade |
 |---|---|
@@ -79,14 +61,16 @@ Outros
 | Tubo-guía para cables | 1 metro |
 | Dremel 200 | 1 |
 
-Consumibles
+### Consumibles
+
 --
 | Descripción | Cantidade |
 |---|---|
 | PCB's sen fibra de vidro (non FR4) | - |
 | Brocas/Fresas | - |
 
-\* O peirao ten que deslizarse fácilmente sobre a varilla de 8mm, e terán as seguintes características.
+
+\* O peirao ten que deslizarse fácilmente sobre a varilla de 8mm, e terán as seguintes características:
 ```
 Lonxitude: 15mm
 Diámetro externo: 11mm
@@ -100,7 +84,7 @@ Creditos
 * Roberto Barrilero
 * Carlos Garcia Saura
 
-Licenza: **Attribution - Share Alike - Creative Commons (<http://creativecommons.org/licenses/by-sa/4.0/>)**  
+Licenza: [Creative Commons BY-SA](http://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Financiación
 
