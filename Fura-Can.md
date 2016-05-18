@@ -4,12 +4,19 @@ Construcción dunha [CNC Cyclone][CYC01] no [Recuncho Maker][REC01].
 
 Esta é unha lista provisional, que iremos completando coas compras definitivas. Está prácticamente copiada de [Bill of Materials][CYC02].
 
+## Financiación
+
+- Buscamos un patrocinador! [Contacta con nós][CON01] se estás interesado.
+
+
 ## Lista de materiais 
+
+Extraída da [lista de materiais da Cyclone (Licenza CC-BY-SA R.Barrilero, C.García)](#)
 
 ### Ferretería
 
-| cant |                           peza                          | prezo | importe |
-|-----:|:--------------------------------------------------------|------:|--------:|
+| Cant |                           Peza                          | Prezo | Importe |
+|-----:|---------------------------------------------------------|------:|--------:|
 |      | **Parafusos**                                           |       |         |
 |   43 | Cabeza hexagonal M3x18mm                                |   x € |     x € |
 |   16 | Cabeza hexagonal M3x10mm                                |   x € |     x € |
@@ -35,6 +42,7 @@ Esta é unha lista provisional, que iremos completando coas compras definitivas.
 |    1 | M8x205mm                                                |   x € |     x € |
 |    1 | M8x290mm                                                |   x € |     x € |
 |    1 | M8x95mm                                                 |   x € |     x € |
+|      |                                                 | **Total** |   **xxx €** | 
 
 ### Electrónica
 
@@ -78,17 +86,6 @@ Grosor do cable: 1mm
 Espirais: 5
 Final: pechado, sen limar
 ```
-
-Creditos
---
-* Roberto Barrilero
-* Carlos Garcia Saura
-
-Licenza: [Creative Commons BY-SA](http://creativecommons.org/licenses/by-sa/4.0/)
-
-## Financiación
-
-- Buscamos un patrocinador! [Contacta con nós][CON01] se estás interesado.
 
 
 
