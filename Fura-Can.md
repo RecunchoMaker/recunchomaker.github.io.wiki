@@ -9,7 +9,7 @@ Esta é unha lista provisional, que iremos completando coas compras definitivas.
 ### Ferretería
 
 | cant |                           peza                          | prezo | importe |
-|------|---------------------------------------------------------|-------|---------|
+|-----:|:--------------------------------------------------------|------:|--------:|
 |      | **Parafusos**                                           |       |         |
 |   43 | Cabeza hexagonal M3x18mm                                |   x € |     x € |
 |   16 | Cabeza hexagonal M3x10mm                                |   x € |     x € |
