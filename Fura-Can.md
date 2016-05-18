@@ -72,12 +72,12 @@ Esta é unha lista provisional, que iremos completando coas compras definitivas.
 |    1 | Base principal de madeira ou plexiglass 280x250mm       |   x € |     x € |
 |    1 | Base de traballo de madeira ou plexiglass. 215x120mm    |   x € |     x € |
 |    1 | Tubo de silicona 12x16x50mm (para aspirador, 1 metro)   |   x € |     x € |
-|    4 | Peiraos\*                                               |   x € |     x € |
+|    4 | Resorte metálico \*                                     |   x € |     x € |
 |    1 | Tubo-guía para cables (1 metro)                         |   x € |     x € |
 |    1 | Dremel 200                                              |   x € |     x € |
 |      |                                                 | **Total** |   **xxx €** | 
 
-\* Ver características do peirao máis abaixo.
+\* Ver características dos resortes máis abaixo.
 
 ### Consumibles
 
@@ -88,13 +88,13 @@ Esta é unha lista provisional, que iremos completando coas compras definitivas.
 |      |                                                 | **Total** |   **xxx €** | 
 
 
-## Peirao
+## Resortes
 
-O peirao ten que deslizarse fácilmente sobre a varilla de 8mm, e terán as seguintes características:
+O resorte ten que deslizarse fácilmente sobre a variña de 8mm, e terá as seguintes características:
 
 * Lonxitude: 15mm
 * Diámetro externo: 11mm
-* Grosor do cable: 1mm
+* Grosor do fío: 1mm
 * Espirais: 5
 * Final: pechado, sen limar
 
