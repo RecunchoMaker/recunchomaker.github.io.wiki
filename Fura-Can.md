@@ -46,10 +46,10 @@ Esta é unha lista provisional, que iremos completando coas compras definitivas.
 |    2 | 8x150mm                                                 |   1 € |     2 € |
 |    2 | 8x250mm                                                 |   1 € |     2 € |
 |      | **Variñas roscadas**                                    |       |         |
-|    1 | M8x205mm                                                |   1 € |     2 € |
-|    1 | M8x290mm                                                |   1 € |     2 € |
-|    1 | M8x95mm                                                 |   2 € |     2 € |
-|      |                                                 | **Total** |    **52 €** | 
+|    1 | M8x205mm                                                |   1 € |     1 € |
+|    1 | M8x290mm                                                |   1 € |     1 € |
+|    1 | M8x95mm                                                 |   1 € |     1 € |
+|      |                                                 | **Total** |    **49 €** | 
 
 ### Electrónica
 
