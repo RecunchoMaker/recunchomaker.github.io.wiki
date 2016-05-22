@@ -39,8 +39,8 @@ Esta é unha lista provisional, que iremos completando coas compras definitivas.
 |   11 | M8                                                      |       |     2 € |
 |    2 | M8 autoblocante                                         |       |     2 € |
 |      | **Rodamentos**                                          |       |         |
-|   11 | LM8UU                                                   |   2 € |  22 x € |
-|    5 | B608ZZ                                                  |   1 € |   5 x € |
+|   11 | LM8UU                                                   |   2 € |    22 € |
+|    5 | B608ZZ                                                  |   1 € |     5 € |
 |      | **Variñas lisas**                                       |       |         |
 |    2 | 8x210mm                                                 |   1 € |     2 € |
 |    2 | 8x150mm                                                 |   1 € |     2 € |
