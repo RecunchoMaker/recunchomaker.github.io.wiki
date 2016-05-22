@@ -25,57 +25,57 @@ Esta é unha lista provisional, que iremos completando coas compras definitivas.
 | Cant |                           Peza                          | Prezo | Importe |
 |-----:|---------------------------------------------------------|------:|--------:|
 |      | **Parafusos**                                           |       |         |
-|   43 | Cabeza hexagonal M3x18mm                                |   x € |     x € |
-|   16 | Cabeza hexagonal M3x10mm                                |   x € |     x € |
-|    4 | Cabeza hexagonal M3x20mm                                |   x € |     x € |
-|    6 | Cabeza hexagonal M3x8mm                                 |   x € |     x € |
-|    5 | Cabeza hexagonal M3x25mm                                |   x € |     x € |
-|    3 | Espárrago M3x4mm                                        |   x € |     x € |
+|   43 | Cabeza hexagonal M3x18mm                                |       |     1 € |
+|   16 | Cabeza hexagonal M3x10mm                                |       |     1 € |
+|    4 | Cabeza hexagonal M3x20mm                                |       |     1 € |
+|    6 | Cabeza hexagonal M3x8mm                                 |       |     1 € |
+|    5 | Cabeza hexagonal M3x25mm                                |       |     1 € |
+|    3 | Espárrago M3x4mm                                        |       |     1 € |
 |      | **Arrandelas**                                          |       |         |
-|    8 | M3                                                      |   x € |     x € |
-|    6 | M8                                                      |   x € |     x € |
+|    8 | M3                                                      |       |     1 € |
+|    6 | M8                                                      |       |     1 € |
 |      | **Porcas**                                              |       |         |
-|   67 | M3                                                      |   x € |     x € |
-|   11 | M8                                                      |   x € |     x € |
-|    2 | M8 autoblocante                                         |   x € |     x € |
+|   67 | M3                                                      |       |     1 € |
+|   11 | M8                                                      |       |     2 € |
+|    2 | M8 autoblocante                                         |       |     2 € |
 |      | **Rodamentos**                                          |       |         |
-|   11 | LM8UU                                                   |   x € |     x € |
-|    5 | B608ZZ                                                  |   x € |     x € |
+|   11 | LM8UU                                                   |   2 € |  22 x € |
+|    5 | B608ZZ                                                  |   1 € |   5 x € |
 |      | **Variñas lisas**                                       |       |         |
-|    2 | 8x210mm                                                 |   x € |     x € |
-|    2 | 8x150mm                                                 |   x € |     x € |
-|    2 | 8x250mm                                                 |   x € |     x € |
+|    2 | 8x210mm                                                 |   1 € |     2 € |
+|    2 | 8x150mm                                                 |   1 € |     2 € |
+|    2 | 8x250mm                                                 |   1 € |     2 € |
 |      | **Variñas roscadas**                                    |       |         |
-|    1 | M8x205mm                                                |   x € |     x € |
-|    1 | M8x290mm                                                |   x € |     x € |
-|    1 | M8x95mm                                                 |   x € |     x € |
-|      |                                                 | **Total** |   **xxx €** | 
+|    1 | M8x205mm                                                |   1 € |     2 € |
+|    1 | M8x290mm                                                |   1 € |     2 € |
+|    1 | M8x95mm                                                 |   2 € |     2 € |
+|      |                                                 | **Total** |    **52 €** | 
 
 ### Electrónica
 
 | Cant |                           Peza                          | Prezo | Importe |
 |-----:|---------------------------------------------------------|------:|--------:|
-|    2 | Final de carreira                                       |   x € |     x € |
-|    1 | Arduino Uno                                             |   x € |     x € |
-|    1 | Placa CNC                                               |   x € |     x € |
-|    3 | Drivers (Pololu A4988)                                  |   x € |     x € |
-|    1 | Fonte de alimentación 12V (mín. 2A)                     |   x € |     x € |
-|    3 | Motores NEMA 17                                         |   x € |     x € |
-|    1 | Tubo termoretráctil (1m)                                |   x € |     x € |
-|      |                                                 | **Total** |   **xxx €** | 
+|    2 | Final de carreira                                       |   2 € |     4 € |
+|    1 | Arduino Uno                                             |  30 € |    30 € |
+|    1 | Placa CNC                                               |  15 € |    15 € |
+|    3 | Drivers (Pololu A4988)                                  |   6 € |    18 € |
+|    1 | Fonte de alimentación 12V (mín. 2A)                     |  30 € |    30 € |
+|    3 | Motores NEMA 17                                         |  14 € |    42 € |
+|    1 | Tubo termoretráctil (1m)                                |       |     1 € |
+|      |                                                 | **Total** |     **140 €** | 
 
 ### Outros
 
 | Cant |                           Peza                          | Prezo | Importe |
 |-----:|---------------------------------------------------------|------:|--------:|
-|    2 | Cables sonda con pinzas cocodrilo                       |   x € |     x € |
-|    1 | Base principal de madeira ou plexiglass 280x250mm       |   x € |     x € |
-|    1 | Base de traballo de madeira ou plexiglass. 215x120mm    |   x € |     x € |
-|    1 | Tubo de silicona 12x16x50mm (para aspirador, 1 metro)   |   x € |     x € |
-|    4 | Resorte metálico \*                                     |   x € |     x € |
-|    1 | Tubo-guía para cables (1 metro)                         |   x € |     x € |
-|    1 | Dremel 200                                              |   x € |     x € |
-|      |                                                 | **Total** |   **xxx €** | 
+|    2 | Cables sonda con pinzas cocodrilo                       |   1 € |     2 € |
+|    1 | Base principal de madeira ou plexiglass 280x250mm       |  10 € |    10 € |
+|    1 | Base de traballo de madeira ou plexiglass. 215x120mm    |  10 € |    10 € |
+|    1 | Tubo de silicona 12x16x50mm (para aspirador, 1 metro)   |   2 € |     2 € |
+|    4 | Resorte metálico \*                                     |   1 € |     4 € |
+|    1 | Tubo-guía para cables (1 metro)                         |   2 € |     2 € |
+|    1 | Dremel 200                                              |  43 € |    43 € |
+|      |                                                 | **Total** |    **73 €** | 
 
 \* Ver características dos resortes máis abaixo.
 
@@ -83,9 +83,9 @@ Esta é unha lista provisional, que iremos completando coas compras definitivas.
 
 | Cant |                           Peza                          | Prezo | Importe |
 |-----:|---------------------------------------------------------|------:|--------:|
-|    ? | PCB's sen fibra de vidro (non FR4)                      |   x € |     x € |
-|    ? | Brocas/Fresas                                           |   x € |     x € |
-|      |                                                 | **Total** |   **xxx €** | 
+|   20 | PCB's sen fibra de vidro (non FR4)                      |   3 € |    60 € |
+|    5 | Pack Brocas/Fresas                                      |  30 € |   150 € |
+|      |                                                 | **Total** |   **210 €** | 
 
 
 ## Resortes
