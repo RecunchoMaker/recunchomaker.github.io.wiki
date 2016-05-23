@@ -2,6 +2,8 @@
 
 Construcción dunha [CNC Cyclone][CYC01] no [Recuncho Maker][REC01].
 
+![CNC Cyclone](img/cyclone_furacan.jpg)
+
 ## Plan
 
 |           datas           |                 tarefa                 |       dependencias       |
