@@ -62,7 +62,7 @@ Esta é unha lista provisional, que iremos completando coas compras definitivas.
 |    1 | Fonte de alimentación 12V (mín. 2A)                     |  30 € |    30 € |
 |    3 | Motores NEMA 17                                         |  14 € |    42 € |
 |    1 | Tubo termoretráctil (1m)                                |       |     1 € |
-|      |                                                 | **Total** |     **140 €** | 
+|      |                                               | **Total** |     **140 €** | 
 
 ### Outros
 
@@ -75,7 +75,8 @@ Esta é unha lista provisional, que iremos completando coas compras definitivas.
 |    4 | Resorte metálico \*                                     |   1 € |     4 € |
 |    1 | Tubo-guía para cables (1 metro)                         |   2 € |     2 € |
 |    1 | Dremel 200                                              |  43 € |    43 € |
-|      |                                                 | **Total** |    **73 €** | 
+|    1 | Bobina de filamento PLA para impresión de pezas         |  20 € |    20 € |
+|      |                                                 | **Total** |    **93 €** | 
 
 \* Ver características dos resortes máis abaixo.
 
@@ -86,6 +87,16 @@ Esta é unha lista provisional, que iremos completando coas compras definitivas.
 |   20 | PCB's sen fibra de vidro (non FR4)                      |   3 € |    60 € |
 |    5 | Pack Brocas/Fresas                                      |  30 € |   150 € |
 |      |                                                 | **Total** |   **210 €** | 
+
+### Custes totais
+
+| Concepto             |  Importe  | 
+|----------------------|----------:|
+| Ferretería           |      49 € | 
+| Electrónica          |     140 € | 
+| Outros               |      93 € |
+| Consumibles          |     210 € |
+|                      | **492 €** | 
 
 
 ## Resortes
