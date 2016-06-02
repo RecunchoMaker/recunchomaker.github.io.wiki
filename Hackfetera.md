@@ -8,7 +8,7 @@ Cousas do destino, caíu nas nosas mans unha cafeteira estragada. Convertímola 
 
 Moi mona ela, ten un display cun reloxo e uns botóns para acendela e programarlle canto tempo se quere tela prendida para manter o café quente. O problema é que o display non dá síntomas de vida: o _display_ non indica nada e premendo o pulsador de _on/off_ non se acende.
 
-Os doadores din que non compensaba amañala polo prezo do servizo técnico e non puideron abrila porque ten uns parafusos pouco comúns, deses que poñen para que desistas de verlle as tripas...
+Os doadores (grazas familia Álvarez-Castro ;) din que non compensaba amañala polo prezo do servizo técnico e non puideron abrila porque ten uns parafusos pouco comúns, deses que poñen para que desistas de verlle as tripas...
 
 -ToDo: foto parafuso tocapelotas-
 
@@ -28,5 +28,29 @@ Tras conseguir o desparafusador triangular especial accedimos ao seu interior on
 
 Pero... para que queremos unha simple cafeteira no _Recuncho Maker_? Que podemos facer a máis de rico café? No noso espírito sempre tratamos de amosar a nosa __creatividade__ e poñer a proba as nosas __habelencias__!
 
--ToDo-
+A idea base é __tomar o control da cafeteira__ e ampliar a interacción mediante sensores e actuadores. A funcionalidade pode ir dende a simple telemetría da [IoT][IOT01] ata onde alcance a imaxinación de cada un.
 
+Partimos da opción de incorporarlle o [microcontrolador _ESP8266_][ESP01] para facer de sistema lapa e conectalo á rede wifi local e de aí á Internet. É unha solución moi barata (uns 3 €) á vez que potente polas súas características de procesador, memoria e conectividade wifi.
+
+Logo de _brainstorming_ duro (e ás veces tolo), os recuncheiros propuxeron os seguintes...
+
+### Posibles hacks
+
+- __Acendido e apagado controlado__: é a operativa máis básica ofrece apagado por seguridade (automático logo dun tempo prudencial de uso) e activación da cafeteira dende servizos remotos.
+
+- __Optimizado de consumo de electricidade__: a posibilidade de optimizar a enerxía que gasta en tirar o café e manter a xarra quente, pois non é a mesma enerxía necesaria para facer ferver o auga que para manter o café quente.
+
+- __Cafetada a fondo perdido__: o sensor no fondo do depósito de auga detectaría cando rematou de facer café e pode avisar do feito cunha notificación sonora e mesmo comunicalo a un [enderezo URL][URL01] de Internet.
+
+- __Carga de auga automática__: en función das racións de café a facer e coa axuda dunha electroválvula conectada a unha toma de auga externa pódese encher o depósito co auga xusta para as racións seleccionadas.
+
+- __Telemetría da actividade__: notificar a un sistema remoto as marcas de tempo de acendido e apagado xenera información que é de interese para inferir a enerxía consumida, cafés e auga subministrados, horas de preferencia para o café...
+
+- __Valoración do café__: logo de facer o tomar o café, o usuario pode valorar se foi un bo ou mal café e así poder dicir, entre outros, a marca de café gustou máis. A máis, pode avisar se fai falla algún subministro (leite, edulcorante, etc).
+
+- ...
+
+
+[ESP01]: https://en.wikipedia.org/wiki/ESP8266
+[IOT01]: https://gl.wikipedia.org/wiki/Internet_das_cousas
+[URL01]: https://gl.wikipedia.org/wiki/URL
