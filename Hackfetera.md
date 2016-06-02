@@ -6,7 +6,7 @@ Cousas do destino, caíu nas nosas mans unha cafeteira estragada. Convertímola 
 
 ## Primeira consulta
 
-Moi mona ela, ten un display cun reloxo e uns botóns para acendela e programarlle canto tempo se quere tela prendida para manter o café quente. O problema é que o display non da síntomas de vida e premendo o pulsador de _on/off_ non se acende.
+Moi mona ela, ten un display cun reloxo e uns botóns para acendela e programarlle canto tempo se quere tela prendida para manter o café quente. O problema é que o display non dá síntomas de vida: o _display_ non indica nada e premendo o pulsador de _on/off_ non se acende.
 
 Os doadores din que non compensaba amañala polo prezo do servizo técnico e non puideron abrila porque ten uns parafusos pouco comúns, deses que poñen para que desistas de verlle as tripas...
 
