@@ -36,21 +36,20 @@ Logo de _brainstorming_ duro (e ás veces tolo), os recuncheiros propuxeron os s
 
 ### Posibles hacks
 
-- __Acendido e apagado controlado__: é a operativa máis básica ofrece apagado por seguridade (automático logo dun tempo prudencial de uso) e activación da cafeteira dende servizos remotos.
+- __Acendido e apagado controlado__: é a operativa máis básica ofrece apagado por seguridade (automático logo dun tempo prudencial de uso) e control da cafeteira dende servizos remotos.
 
-- __Optimizado de consumo de electricidade__: a posibilidade de optimizar a enerxía que gasta en tirar o café e manter a xarra quente, pois non é a mesma enerxía necesaria para facer ferver o auga que para manter o café quente.
+- __Optimizado de consumo de electricidade__: danos a posibilidade de optimizar a enerxía que gasta en tirar o café e manter a xarra quente, pois non é a mesma enerxía necesaria para facer ferver o auga que para manter o café quente.
 
-- __Cafetada a fondo perdido__: o sensor no fondo do depósito de auga detectaría cando rematou de facer café e pode avisar do feito cunha notificación sonora e mesmo comunicalo a un [enderezo URL][URL01] de Internet.
+- __Cafetada a fondo perdido__: o sensor no fondo do depósito de auga detectaría cando rematou de facer café e pode avisar do feito cunha notificación sonora e mesmo comunicalo a un enderezo URL de Internet.
 
-- __Carga de auga automática__: en función das racións de café a facer e coa axuda dunha electroválvula conectada a unha toma de auga externa pódese encher o depósito co auga xusta para as racións seleccionadas.
+- __Carga de auga automática__: en función das racións de café a facer e coa axuda dunha electroválvula conectada a unha toma de auga externa pódese encher o depósito co auga xusta para as racións seleccionadas. O depósito non criaría algas porque só se enche para facer café.
 
-- __Telemetría da actividade__: notificar a un sistema remoto as marcas de tempo de acendido e apagado xenera información que é de interese para inferir a enerxía consumida, cafés e auga subministrados, horas de preferencia para o café...
+- __Telemetría da actividade__: notificar a un sistema remoto as marcas de tempo de acendido e apagado xenera información que é de interese para inferir a enerxía consumida, cafés e auga subministrados, horas de preferencia para o café... Inventamos o _Coffee Bigdata_!
 
-- __Valoración do café__: logo de facer o tomar o café, o usuario pode valorar se foi un bo ou mal café e así poder dicir, entre outros, a marca de café gustou máis. A máis, pode avisar se fai falla algún subministro (leite, edulcorante, etc).
+- __Feedback do consumidor__: logo de facer e disfrutar do café, o usuario pode valorar se foi un bo ou mal café e así poder dicir, entre outros, a marca de café gusta máis. Tamén pode avisar se fai falla repoñer algún subministro (leite, edulcorante, etc).
 
 - ...
 
 
 [ESP01]: https://en.wikipedia.org/wiki/ESP8266
 [IOT01]: https://gl.wikipedia.org/wiki/Internet_das_cousas
-[URL01]: https://gl.wikipedia.org/wiki/URL
