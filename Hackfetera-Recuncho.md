@@ -1,4 +1,4 @@
-# Hackfetera
+# Hackfetera Recuncho
 
 Cousas do destino, caíu nas nosas mans unha cafeteira estragada. Convertímola nunha __fonte de aprendizaxe e posta de ideas en común__ onde o que menos importaba é que fixera café. Que argallamos no _Recuncho Maker_ cunha cafeteira que estaba condanada a morrer nun punto limpo?
 
