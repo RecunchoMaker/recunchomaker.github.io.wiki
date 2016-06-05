@@ -28,7 +28,7 @@ Tras conseguir o desparafusador triangular especial accedimos ao seu interior on
 
 Analizando compoñente a compoñente da placa e probando co polímetro, detectouse que unha resistencia ofrecía resistencia infinita cando nas súas bandas indica que é de 5,1Ω
 
-![Resistencia queimada](img/hackfetera/resisteza_ko.jpg)
+![Resistencia queimada](img/hackfetera/resistenza_ko.jpg)
 
 -ToDo: plans de arranxo-
 
