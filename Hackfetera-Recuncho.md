@@ -18,7 +18,9 @@ De paso, lembrar tamén aos consumidores que no momento de mercar un produto val
 
 ## Diagnose técnica
 
-Tras conseguir o desparafusador triangular especial accedimos ao seu interior onde se nos mostrou unha cafeteira controlada por unha electrónica. 
+Tras conseguir o desparafusador triangular especial accedimos ao seu interior onde se nos mostrou unha cafeteira controlada por unha electrónica composta por unha placa que manexa a potencia e outra cun microcontrolador que manexa o display e botóns frontais.
+
+![Electrónica que manexa a cafeteira](img/hackfetera/electronica.jpg)
 
 É unha evolución interesante das cafeteiras eléctricas de toda a vida que __incorpora unha electrónica para manexar o acendido e apagado de xeito programado__ e así evitar que se nos esqueza apagala (nunca vos quedou a dúbida ao sair da casa?).
 
@@ -26,7 +28,7 @@ Tras conseguir o desparafusador triangular especial accedimos ao seu interior on
 
 Analizando compoñente a compoñente da placa e probando co polímetro, detectouse que unha resistencia ofrecía resistencia infinita cando nas súas bandas indica que é de 5,1Ω
 
--ToDo: foto da resistencia queimada-
+![Resistencia queimada](img/hackfetera/resisteza_ko.jpg)
 
 -ToDo: plans de arranxo-
 
@@ -35,6 +37,10 @@ Analizando compoñente a compoñente da placa e probando co polímetro, detectou
 Pero... para que queremos unha simple cafeteira no _Recuncho Maker_? Que podemos facer, a máis de rico café? No noso espírito sempre tratamos de amosar a nosa __creatividade__ e poñer a proba as nosas __habelencias__!
 
 A idea base é __tomar o control da cafeteira__ e ampliar a interacción mediante sensores e actuadores. A funcionalidade pode ir dende a simple telemetría da [IoT][IOT01] ata onde alcance a imaxinación de cada un.
+
+Examinamos como funcionaba o control pola electrónica do microcontrolador e escollimos uns puntos no circuito para simular o acendido por pulsación do botón e detección de acendido para saber cando se prende manualmente.
+
+![Intervención de circuito para o seu control](img/hackfetera/control_lapa.jpg)
 
 Partimos da opción de incorporarlle o [microcontrolador _ESP8266_][ESP01] para facer de sistema lapa e conectalo á rede wifi local e de aí á Internet. É unha solución moi barata (uns 3 €) á vez que potente polas súas características de procesador, memoria e conectividade wifi.
 
