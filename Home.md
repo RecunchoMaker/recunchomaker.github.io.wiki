@@ -9,7 +9,7 @@ Aquí recopilamos toda a información de interese para o [Recuncho Maker][REC01]
 - [Equipo-T][EQU01]
 - [Robik][ROB01]
 - [CNC Fura-Can][FUR01]
-- [Hackfetera Recuncho][HAC01]
+- [Hackfeteira Recuncho][HAC01]
 
 
 ## Asociación
@@ -28,7 +28,7 @@ Aquí recopilamos toda a información de interese para o [Recuncho Maker][REC01]
 [EQU01]: Equipo-T
 [EST01]: Estatutos
 [FUR01]: Fura-Can
-[HAC01]: Hackfetera-Recuncho
+[HAC01]: Hackfeteira-Recuncho
 [INS01]: https://docs.google.com/document/d/1k2TATbmWS9pJ77lSVPSJrVpGLh7Qyf-Sjhx6YQa4ltE/edit?usp=sharing
 [PRO01]: Protocolo-Novos-Membros
 [REC01]: http://recunchomaker.org

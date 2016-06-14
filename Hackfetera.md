@@ -1,2 +1,2 @@
 
-Páxina movida a [Hackfetera-Recuncho](Hackfetera-Recuncho)
+Páxina movida a [Hackfeteira-Recuncho](Hackfeteira-Recuncho)
