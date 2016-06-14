@@ -2,13 +2,12 @@
 
 Cousas do destino, caíu nas nosas mans unha cafeteira estragada. Convertímola nunha __fonte de aprendizaxe e posta de ideas en común__ onde o que menos importaba é que fixera café. Que argallamos no _Recuncho Maker_ cunha cafeteira que estaba condanada a morrer nun punto limpo?
 
--ToDo: foto da cafeteira-
+![Fagor CG-414-D](img/hackfeteira/fagor_gc414.jpg)
+
 
 ## Primeira consulta
 
 Moi mona ela, trátase dunha Fagor modelo CG-414-D. Ten un display cun reloxo e uns botóns para acendela e programarlle canto tempo se quere tela prendida para manter o café quente. O problema é que non dá síntomas de vida: o _display_ non indica nada e premendo o pulsador de _on/off_ non se acende.
-
-![Fagor CG-414-D](img/hackfeteira/fagor_gc414.jpg)
 
 Os doadores (grazas familia Álvarez-Castro ;) din que non compensaba amañala polo prezo do servizo técnico e non puideron abrila porque ten uns parafusos pouco comúns, deses que poñen para que non fochiques nas tripas...
 
@@ -32,9 +31,11 @@ Analizando compoñente a compoñente da placa e probando co polímetro, detectou
 
 ![Resistencia queimada](img/hackfeteira/resistenza_ko.jpg)
 
--ToDo: plans de arranxo-
+Todo foi cambiar a resistencia danada por unha nova. Nada máis conectala á corrente, a cafeteira tomou vida e acendeu o display. De seguido premimos o botón on/off ao lado do display e acendeu perfectamente e quentou a base de manter quente a xarra. Funciona!
 
-## De cafetera a hackfetera
+![Resistencia reparada](img/hackfeteira/resistenza_ok.jpg)
+
+## De cafeteira a hackfeteira
 
 Pero... para que queremos unha simple cafeteira no _Recuncho Maker_? Que podemos facer, a máis de rico café? No noso espírito sempre tratamos de amosar a nosa __creatividade__ e poñer a proba as nosas __habelencias__!
 
