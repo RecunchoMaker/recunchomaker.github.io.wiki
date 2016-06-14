@@ -1,4 +1,4 @@
-# Hackfetera Recuncho
+# Hackfeteira Recuncho
 
 Cousas do destino, caíu nas nosas mans unha cafeteira estragada. Convertímola nunha __fonte de aprendizaxe e posta de ideas en común__ onde o que menos importaba é que fixera café. Que argallamos no _Recuncho Maker_ cunha cafeteira que estaba condanada a morrer nun punto limpo?
 
@@ -6,11 +6,13 @@ Cousas do destino, caíu nas nosas mans unha cafeteira estragada. Convertímola 
 
 ## Primeira consulta
 
-Moi mona ela, ten un display cun reloxo e uns botóns para acendela e programarlle canto tempo se quere tela prendida para manter o café quente. O problema é que o display non dá síntomas de vida: o _display_ non indica nada e premendo o pulsador de _on/off_ non se acende.
+Moi mona ela, trátase dunha Fagor modelo CG-414-D. Ten un display cun reloxo e uns botóns para acendela e programarlle canto tempo se quere tela prendida para manter o café quente. O problema é que non dá síntomas de vida: o _display_ non indica nada e premendo o pulsador de _on/off_ non se acende.
+
+![Fagor CG-414-D](img/hackfeteira/fagor_gc414.jpg)
 
 Os doadores (grazas familia Álvarez-Castro ;) din que non compensaba amañala polo prezo do servizo técnico e non puideron abrila porque ten uns parafusos pouco comúns, deses que poñen para que non fochiques nas tripas...
 
--ToDo: foto parafuso tocapelotas-
+![Parafuso tocapelotas](img/hackfeteira/parafuso_cabron.jpg)
 
 Neste punto, dende _Recuncho Maker_, queremos dicir que o fabricante debería __desistir de tratar aos consumidores como simples adictos ao café__ que non saben cambiar un fusible.
 
@@ -20,7 +22,7 @@ De paso, lembrar tamén aos consumidores que no momento de mercar un produto val
 
 Tras conseguir o desparafusador triangular especial accedimos ao seu interior onde se nos mostrou unha cafeteira controlada por unha electrónica composta por unha placa que manexa a potencia e outra cun microcontrolador que manexa o display e botóns frontais.
 
-![Electrónica que manexa a cafeteira](img/hackfetera/electronica.jpg)
+![Electrónica que manexa a cafeteira](img/hackfeteira/electronica.jpg)
 
 É unha evolución interesante das cafeteiras eléctricas de toda a vida que __incorpora unha electrónica para manexar o acendido e apagado de xeito programado__ e así evitar que se nos esqueza apagala (nunca vos quedou a dúbida ao sair da casa?).
 
@@ -28,7 +30,7 @@ Tras conseguir o desparafusador triangular especial accedimos ao seu interior on
 
 Analizando compoñente a compoñente da placa e probando co polímetro, detectouse que unha resistencia ofrecía resistencia infinita cando nas súas bandas indica que é de 5,1Ω
 
-![Resistencia queimada](img/hackfetera/resistenza_ko.jpg)
+![Resistencia queimada](img/hackfeteira/resistenza_ko.jpg)
 
 -ToDo: plans de arranxo-
 
@@ -40,7 +42,7 @@ A idea base é __tomar o control da cafeteira__ e ampliar a interacción mediant
 
 Examinamos como funcionaba o control pola electrónica do microcontrolador e escollimos uns puntos no circuito para simular o acendido por pulsación do botón e detección de acendido para saber cando se prende manualmente.
 
-![Intervención de circuito para o seu control](img/hackfetera/control_lapa.jpg)
+![Intervención de circuito para o seu control](img/hackfeteira/control_lapa.jpg)
 
 Partimos da opción de incorporarlle o [microcontrolador _ESP8266_][ESP01] para facer de sistema lapa e conectalo á rede wifi local e de aí á Internet. É unha solución moi barata (uns 3 €) á vez que potente polas súas características de procesador, memoria e conectividade wifi.
 
