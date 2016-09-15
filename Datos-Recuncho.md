@@ -20,7 +20,7 @@
 * GPS - 42°52'53.1"N 8°32'23.2"W
 ## Recuncho na rede
 
-* RecunchoMaker.org
+* RecunchoMaker.org - http://recunchomaker.org/
 * Google Groups - http://cort.as/feV8
 * Github - http://cort.as/feVs
 * Flickr - http://cort.as/feWB
