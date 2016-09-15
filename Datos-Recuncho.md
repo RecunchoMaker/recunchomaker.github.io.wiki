@@ -16,9 +16,8 @@
 
 ## Recuncho no mundo real
 
-* Travesa Escultor Asorey, 14 - Santiago de Compostela 
-* GPS - 42°53'04.2"N 8°32'18.4"W
-
+* Praza do Matadoiro, 6 - Santiago de Compostela 
+* GPS - 42°52'53.1"N 8°32'23.2"W
 ## Recuncho na rede
 
 * RecunchoMaker.org
