@@ -22,6 +22,7 @@ Aquí recopilamos toda a información de interese para o [Recuncho Maker][REC01]
 ## Titoriais
 
 - [Pequena introdución a Markdown][TIT01]
+- [Pequena introdución a Jekill][TIT02]
 
 <!-- ligazóns -->
 [DOU01]: https://docs.google.com/presentation/d/1ckSF0W48lZRUOg3znnY5CTKBPLtAWGdrm28bY3Bswno/edit#slide=id.p
