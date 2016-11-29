@@ -4,20 +4,6 @@ Construcción dunha [CNC Cyclone][CYC01] no [Recuncho Maker][REC01].
 
 ![CNC Cyclone](img/cyclone_furacan.jpg)
 
-## Plan
-
-|           datas           |                 tarefa                 |       dependencias       |
-|---------------------------|----------------------------------------|--------------------------|
-| 14 mai 2016 - 21 mai 2016 | 1. Elaboración de orzamento.           |                          |
-| 14 mai 2016 - 31 mai 2016 | 2. Busca de financiación.              | 1(EE)                    |
-| 1 xuñ 2016 - 1 xul 2016   | 3. Merca e impresión de pezas          | 2(ES)                    |
-| 2 xul 2016 - 30 xul 2016  | 4. Construcción e probas               | 3(ES)                    |
-
-
-## Financiación
-
-- Buscamos un __patrocinador__! [Contacta con nós][CON01] se estás interesado.
-
 ## Lista de materiais 
 
 Esta é unha lista provisional, que iremos completando coas compras definitivas. Extraída da [lista de materiais da Cyclone][CYC02] (Licenza CC-BY-SA R.Barrilero, C.García)
