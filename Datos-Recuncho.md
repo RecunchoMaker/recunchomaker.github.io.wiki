@@ -16,8 +16,9 @@
 
 ## Recuncho no mundo real
 
-* Praza do Matadoiro, 6 - Santiago de Compostela 
-* GPS - 42°52'53.1"N 8°32'23.2"W
+* Caramoniña - Travesía do Escultor Asorey nº 14 - Santiago de Compostela 
+* GPS - [42.884 N, 8.538 W](https://goo.gl/maps/um94kWrjh9u)
+
 ## Recuncho na rede
 
 * RecunchoMaker.org - http://recunchomaker.org/
