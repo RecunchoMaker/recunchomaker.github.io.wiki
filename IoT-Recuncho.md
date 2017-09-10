@@ -20,6 +20,13 @@ Se non fora así fala co teu administrador de redes para que solicite a conexió
 
 Para establecer unha conexión directa co servidor OpenVPN do Recuncho Maker, precisas dun cliente OpenVPN e configuración de acceso. Consulta co administrador de redes do Recuncho Maker para obter un acceso.
 
+#### Estrutura da VPN
+
+- Rede IP: 10.27.0.0/16
+- Subredes físicas
+    - 10.27.1.0/24 (caromonina.lan)
+    - 10.27.2.0/24 (recunchomobil.lan )
+
 ### Servizos IoT
 
 #### MQTT
