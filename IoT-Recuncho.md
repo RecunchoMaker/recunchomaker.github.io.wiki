@@ -1,0 +1,28 @@
+## Conexión dos dispositivos IoT
+
+A IoT do recuncho é unha subrede virtual á que se ten acceso a través da VPN do Recuncho. Nela atópanse os servizos que dan soporte ao IoT facendo de receptores e emisores de datos para os dispositivos conectados e para outros servizos.
+
+### VPN Recuncho Maker
+
+A VPN do Recuncho Maker é accesible a través dun cliente OpenVPN que fará unha conexión punto a punto conectándose ao servidor OpenVPN. Isto quere dicir que **para estar conectado á VPN**:
+
+1. a rede local na que te conectas ten pasarela á VPN do Recuncho
+2. que poidas estableder conexión directa co servidor OpenVPN do Recuncho
+
+No caso 1. podes comprobalo facendo **ping a 10.27.0.1** e deberías recibir una resposta como esta:
+
+    $ ping 10.27.0.1
+    PING 10.27.0.1 (10.27.0.1): 56 data bytes
+    64 bytes from 10.27.0.1: seq=0 ttl=64 time=82.101 ms
+    ...
+
+Se non fora así fala co teu administrador de redes para que solicite a conexión á VPN do Recuncho (paso 2.)
+
+Para establecer unha conexión directa co servidor OpenVPN do Recuncho Maker, precisas dun cliente OpenVPN e configuración de acceso. Consulta co administrador de redes do Recuncho Maker para obter un acceso.
+
+### Servizos IoT
+
+#### MQTT
+
+-ToDo-
+
