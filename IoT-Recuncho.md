@@ -29,7 +29,13 @@ Para establecer unha conexión directa co servidor OpenVPN do Recuncho Maker, pr
 
 ### Servizos IoT
 
-#### MQTT
+#### MQTT Recuncho (10.27.0.103:1884)
 
--ToDo-
+Topics:
+
+- **/recuncho/caramonina** Eventos acontecidos no local de Caramoniña
+- **/recuncho/caramonina/network/connections/up** Ligazóns á rede de Caramoniña
+- **/recuncho/caramonina/sensors** Sensores presentes en Caramoniña.
+- **/recuncho/caramonina/sensors/temperature/01** Temperatura punto 1
+- **/recuncho/caramonina/sensors/presence/01** Presenza punto 1
 
