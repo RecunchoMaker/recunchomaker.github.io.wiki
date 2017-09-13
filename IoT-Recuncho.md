@@ -29,7 +29,7 @@ Para establecer unha conexión directa co servidor OpenVPN do Recuncho Maker, pr
 
 ### Servizos IoT
 
-#### MQTT Recuncho (10.27.0.103:1884)
+#### MQTT Recuncho (10.27.0.103:1883)
 
 Topics:
 
