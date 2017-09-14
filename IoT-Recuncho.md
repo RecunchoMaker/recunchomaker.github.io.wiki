@@ -38,4 +38,7 @@ Topics:
 - **recuncho/caramonina/sensors** Sensores presentes en Caramoniña.
 - **recuncho/caramonina/sensors/temperature/01** Temperatura punto 1
 - **recuncho/caramonina/sensors/presence/01** Presenza punto 1
+- **recuncho/mobil01** Eventos acontecidos na rede do Recuncho Móbil (fonera)
+- **recuncho/mobil01/network/wifi/mac-aabbccddeeff** Ligazóns á rede do Recuncho Móbil pola fonera
+
 
