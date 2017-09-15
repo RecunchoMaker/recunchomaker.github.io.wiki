@@ -29,16 +29,17 @@ Para establecer unha conexión directa co servidor OpenVPN do Recuncho Maker, pr
 
 ### Servizos IoT
 
-#### MQTT Recuncho (10.27.0.103:1883)
+#### MQTT Recuncho
 
-Topics:
-
-- **recuncho/caramonina** Eventos acontecidos no local de Caramoniña
-- **recuncho/caramonina/network/wifi/mac-aabbccddeeff** Ligazóns á rede de Caramoniña
-- **recuncho/caramonina/sensors** Sensores presentes en Caramoniña.
-- **recuncho/caramonina/sensors/temperature/01** Temperatura punto 1
-- **recuncho/caramonina/sensors/presence/01** Presenza punto 1
-- **recuncho/mobil01** Eventos acontecidos na rede do Recuncho Móbil (fonera)
-- **recuncho/mobil01/network/wifi/mac-aabbccddeeff** Ligazóns á rede do Recuncho Móbil pola fonera
+- Server: mqtt.vpn.recunchomaker.org (10.27.0.103)
+- Port: 1883
+- Topics:
+    - **recuncho/caramonina** Eventos acontecidos no local de Caramoniña
+        - **recuncho/caramonina/network/wifi/mac-aabbccddeeff** Ligazóns á rede de Caramoniña
+        - **recuncho/caramonina/sensors** Sensores presentes en Caramoniña.
+            - **recuncho/caramonina/sensors/temperature/01** Temperatura punto 1
+            - **recuncho/caramonina/sensors/presence/01** Presenza punto 1
+    - **recuncho/mobil-01** Eventos acontecidos na rede do Recuncho Móbil (fonera)
+        - **recuncho/mobil-01/network/wifi/mac-aabbccddeeff** Ligazóns á rede pola fonera
 
 
