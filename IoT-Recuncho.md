@@ -24,8 +24,8 @@ Para establecer unha conexión directa co servidor OpenVPN do Recuncho Maker, pr
 
 - Rede IP: 10.27.0.0/16
 - Subredes físicas
-    - 10.27.1.0/24 (caromonina.lan)
-    - 10.27.2.0/24 (recunchomobil.lan )
+    - 10.27.1.0/24 (caramonina.lan, tun0 belkin en .2)
+    - 10.27.2.0/24 (mobil-01.lan, tun0 fonera en .2)
 
 ### Servizos IoT
 
@@ -35,11 +35,15 @@ Para establecer unha conexión directa co servidor OpenVPN do Recuncho Maker, pr
 - Port: 1883
 - Topics:
     - **recuncho/caramonina** Eventos acontecidos no local de Caramoniña
-        - **recuncho/caramonina/network/wifi/mac-aabbccddeeff** Ligazóns á rede de Caramoniña
+        - **recuncho/caramonina/wifi** Ligazóns sen fíos á rede de Caramoniña
+            - **recuncho/caramonina/wifi/in/mac-aabbccddeeff** dispositivos ligados (payload é a IP)
+            - **recuncho/caramonina/wifi/out/mac-aabbccddeeff** dispositivos desligados (payload é a IP)
         - **recuncho/caramonina/sensors** Sensores presentes en Caramoniña.
-            - **recuncho/caramonina/sensors/temperature/01** Temperatura punto 1
-            - **recuncho/caramonina/sensors/presence/01** Presenza punto 1
-    - **recuncho/mobil-01** Eventos acontecidos na rede do Recuncho Móbil (fonera)
-        - **recuncho/mobil-01/network/wifi/mac-aabbccddeeff** Ligazóns á rede pola fonera
+            - **recuncho/caramonina/sensors/presence/01** Presenza punto 1 (payload 1 ou 0 indicando presenza)
+            - **recuncho/caramonina/sensors/temperature/01** Temperatura punto 1 (payload cos grados centígrados)
+    - **recuncho/mobil-01** Eventos acontecidos onde estea o Recuncho Móbil (fonera)
+        - **recuncho/mobil-01/wifi** Ligazóns sen fíos á rede pola fonera
+            - **recuncho/mobil-01/wifi/in/mac-aabbccddeeff** dispositivos ligados (payload é a IP)
+            - **recuncho/mobil-01/wifi/out/mac-aabbccddeeff** dispositivos desligados (payload é a IP)
 
 
