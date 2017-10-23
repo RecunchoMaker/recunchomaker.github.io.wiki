@@ -4,8 +4,8 @@
 
     Asociación Recuncho Maker
     CIF G70468954
-    Rúa Mallou de Abaixo, 40
-    15707 Santiago de Compostela
+    Rúa do Tambre, 61
+    15705 Santiago de Compostela
 
 ## Rexistro de Asociacións
 
