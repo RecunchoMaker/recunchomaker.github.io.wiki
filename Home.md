@@ -36,6 +36,6 @@ Aquí recopilamos toda a información de interese para o [Recuncho Maker][REC01]
 [PRO01]: Protocolo-Novos-Membros
 [REC01]: http://recunchomaker.org
 [REC02]: Datos-Recuncho
-[ROB01]: http://recunchomaker.org/robik
+[ROB01]: https://github.com/RecunchoMaker/robik
 [TIT01]: Titorial-markdown
 [TIT02]: Titorial-Jekill
