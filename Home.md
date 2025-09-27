@@ -11,6 +11,7 @@ Aquí recopilamos toda a información de interese para o [Recuncho Maker][REC01]
 - [CNC Fura-Can][FUR01]
 - [Hackfeteira Recuncho][HAC01]
 - [IoT Recuncho][IOT01]
+- [Open SOSbutton][SOS01]
 
 
 ## Asociación
@@ -37,5 +38,6 @@ Aquí recopilamos toda a información de interese para o [Recuncho Maker][REC01]
 [REC01]: http://recunchomaker.org
 [REC02]: Datos-Recuncho
 [ROB01]: https://github.com/RecunchoMaker/robik
+[SOS01]: Open-SOSButton
 [TIT01]: Titorial-markdown
 [TIT02]: Titorial-Jekill
