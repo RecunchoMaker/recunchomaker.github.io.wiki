@@ -2,6 +2,6 @@
 
 A simple platform that allows users to call for immediate help with a single click, connecting them directly to their loved ones and emergency services.
 
-Home page --> [sosbtn.org](https://sosbtn.org)
-
 ![Open SOSbutton logo](http://sosbtn.org/images/logo.png)
+
+Home page --> [sosbtn.org](https://sosbtn.org)
