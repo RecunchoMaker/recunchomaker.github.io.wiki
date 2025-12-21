@@ -16,8 +16,8 @@
 
 ## Recuncho no mundo real
 
-* Caramoniña - Travesía do Escultor Asorey nº 14 - Santiago de Compostela 
-* GPS - [42.884 N, 8.538 W](https://goo.gl/maps/um94kWrjh9u)
+* Cornes, Rúa de Manuel Beiras, 3, 15706 Santiago de Compostela, A Coruña, Spain
+* GPS - [42.8698 N, 8.5523 W](https://maps.app.goo.gl/6nybmym31bAVSQuC8)
 
 ## Recuncho na rede
 
